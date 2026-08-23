@@ -1,7 +1,7 @@
 from django.shortcuts import render, redirect
 from django.contrib.auth import authenticate, login, logout
 from django.contrib import messages
-from .models import Customer
+from .models import Customer,Enquiery
 
 
 # =========================
@@ -45,6 +45,29 @@ def projects(request):
 # =========================
 
 def contact(request):
+    if request.method == "POST":
+
+        First_Name = request.POST.get("first_name")
+        Last_Name = request.POST.get("last_name")
+        Phone_Number = request.POST.get("phone")
+        Service_Required = request.POST.get("service")
+        Email = request.POST.get("email")
+        Messages = request.POST.get("message")
+
+
+        enquiery = Enquiery(
+                First_Name = First_Name,
+                Last_Name = Last_Name,
+                Phone_Number = Phone_Number,
+                Service_Required = Service_Required,
+                Email = Email,
+                Messages = Messages ,
+                )
+        enquiery.save()
+         # Success
+        messages.success(request,"Sent successfully !")
+        return redirect("contact")
+
     return render(request, "contact.html")
 
 
@@ -156,7 +179,7 @@ def profile(request):
 
     return render(
         request,
-        "accounts/profile.html"
+        "customer/profile.html"
     )
 
 
@@ -168,5 +191,5 @@ def my_bookings(request):
 
     return render(
         request,
-        "bookings/my_bookings.html"
+        "customer/my_bookings.html"
     )

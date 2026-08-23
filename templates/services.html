@@ -1,107 +1,214 @@
 {% extends "base.html" %}
 
-{% block title %}Services | EventPlatform{% endblock %}
+{% block title %}Our Services | SolarPro{% endblock %}
 
 {% block content %}
 
-<section class="page-header">
+<div class="container py-5">
 
-    <div class="container">
+```
+<div class="text-center mb-5">
 
-        <h1>Our Services</h1>
+    <span class="text-success fw-semibold">
+        OUR SERVICES
+    </span>
 
-        <p>
-            Find everything you need to organize your perfect event.
-        </p>
+    <h1 class="fw-bold mt-2">
+        Complete Solar Solutions
+    </h1>
 
-    </div>
+    <p class="text-muted">
+        From consultation to installation and maintenance,
+        we've got your solar journey covered.
+    </p>
 
-</section>
-
-
-<section class="container services-section">
-
-    <div class="service-grid">
-
-        <div class="service-card">
-            <h2>📸 Photography</h2>
-            <p>
-                Professional photographers for weddings,
-                birthdays and special events.
-            </p>
-
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
-        </div>
+</div>
 
 
-        <div class="service-card">
-            <h2>🍽️ Catering</h2>
-            <p>
-                Find catering services suitable for your
-                event and budget.
-            </p>
+<div class="row g-4">
 
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
-        </div>
+    <div class="col-md-6 col-lg-4">
 
+        <div class="card h-100 border-0 shadow-sm">
 
-        <div class="service-card">
-            <h2>🌸 Decoration</h2>
-            <p>
-                Transform your venue with professional
-                event decorators.
-            </p>
+            <div class="card-body p-4">
 
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
-        </div>
+                <i class="bi bi-house-check text-success"
+                   style="font-size: 45px;"></i>
 
+                <h4 class="fw-bold mt-3">
+                    Residential Solar
+                </h4>
 
-        <div class="service-card">
-            <h2>🏛️ Venues</h2>
-            <p>
-                Discover venues for weddings, parties,
-                corporate events and more.
-            </p>
+                <p class="text-muted">
+                    Solar power systems designed specifically
+                    for homes and residential properties.
+                </p>
 
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
-        </div>
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Get Consultation
+                </a>
 
+            </div>
 
-        <div class="service-card">
-            <h2>🎵 Music & DJ</h2>
-            <p>
-                Find DJs and music services to make
-                your event memorable.
-            </p>
-
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
-        </div>
-
-
-        <div class="service-card">
-            <h2>💄 Makeup & Styling</h2>
-            <p>
-                Professional makeup artists and stylists
-                for your special occasion.
-            </p>
-
-            <a href="#" class="btn btn-primary">
-                Explore
-            </a>
         </div>
 
     </div>
 
-</section>
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-building text-success"
+                   style="font-size: 45px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Commercial Solar
+                </h4>
+
+                <p class="text-muted">
+                    Cost-effective solar solutions for offices,
+                    shops, factories and businesses.
+                </p>
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Get Consultation
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-tools text-success"
+                   style="font-size: 45px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Solar Maintenance
+                </h4>
+
+                <p class="text-muted">
+                    Keep your solar panels operating efficiently
+                    with professional maintenance.
+                </p>
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Request Service
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-calculator text-success"
+                   style="font-size: 45px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Solar Consultation
+                </h4>
+
+                <p class="text-muted">
+                    Understand your energy requirements and
+                    choose the right solar system.
+                </p>
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Book Consultation
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-sun text-success"
+                   style="font-size: 45px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Solar Installation
+                </h4>
+
+                <p class="text-muted">
+                    Professional installation by experienced
+                    solar technicians.
+                </p>
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-battery-charging text-success"
+                   style="font-size: 45px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Solar Storage
+                </h4>
+
+                <p class="text-muted">
+                    Battery storage solutions for reliable
+                    backup power.
+                </p>
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-outline-success">
+                    Learn More
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+</div>
 
 {% endblock %}

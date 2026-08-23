@@ -1,82 +1,52 @@
 {% extends "base.html" %}
 
-{% block title %}Projects | EventPlatform{% endblock %}
+{% block title %}Our Projects | SolarPro{% endblock %}
 
 {% block content %}
 
-<section class="page-header">
+<div class="container py-5">
 
-    <div class="container">
+```
+<div class="text-center mb-5">
 
-        <h1>Our Projects</h1>
+    <span class="text-success fw-semibold">
+        OUR WORK
+    </span>
 
-        <p>
-            Take a look at some of the events we've helped organize.
-        </p>
+    <h1 class="fw-bold mt-2">
+        Solar Projects
+    </h1>
 
-    </div>
+    <p class="text-muted">
+        Explore some of our residential and commercial solar solutions.
+    </p>
 
-</section>
+</div>
 
 
-<section class="container projects-section">
+<div class="row g-4">
 
-    <div class="project-grid">
+    <div class="col-md-6 col-lg-4">
 
-        <div class="project-card">
+        <div class="card h-100 border-0 shadow-sm">
 
-            <div class="project-image">
-                <span>Wedding Event</span>
-            </div>
+            <div class="card-body p-4">
 
-            <div class="project-content">
+                <i class="bi bi-house-fill text-success"
+                   style="font-size: 50px;"></i>
 
-                <h2>Dream Wedding</h2>
+                <h4 class="fw-bold mt-3">
+                    Residential Installation
+                </h4>
 
-                <p>
-                    Complete wedding planning including decoration,
-                    catering, photography and venue management.
+                <p class="text-muted">
+                    Rooftop solar installation for a residential
+                    property.
                 </p>
 
-            </div>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <div class="project-image">
-                <span>Birthday Party</span>
-            </div>
-
-            <div class="project-content">
-
-                <h2>Birthday Celebration</h2>
-
-                <p>
-                    A beautiful birthday celebration with decoration,
-                    catering and entertainment.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <div class="project-card">
-
-            <div class="project-image">
-                <span>Corporate Event</span>
-            </div>
-
-            <div class="project-content">
-
-                <h2>Corporate Conference</h2>
-
-                <p>
-                    Complete event management for a professional
-                    corporate conference.
-                </p>
+                <span class="badge text-bg-success">
+                    Residential
+                </span>
 
             </div>
 
@@ -84,6 +54,67 @@
 
     </div>
 
-</section>
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-building-fill text-success"
+                   style="font-size: 50px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Commercial Solar
+                </h4>
+
+                <p class="text-muted">
+                    Large-scale solar installation designed
+                    to reduce business energy costs.
+                </p>
+
+                <span class="badge text-bg-success">
+                    Commercial
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 border-0 shadow-sm">
+
+            <div class="card-body p-4">
+
+                <i class="bi bi-sun text-success"
+                   style="font-size: 50px;"></i>
+
+                <h4 class="fw-bold mt-3">
+                    Rooftop Solar
+                </h4>
+
+                <p class="text-muted">
+                    Efficient rooftop solar solution for
+                    reducing grid dependency.
+                </p>
+
+                <span class="badge text-bg-success">
+                    Rooftop
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+</div>
 
 {% endblock %}

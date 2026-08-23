@@ -1,108 +1,68 @@
 {% extends "base.html" %}
 
-{% block title %}My Bookings | EventPlatform{% endblock %}
+{% block title %}My Bookings | SolarPro{% endblock %}
 
 {% block content %}
 
-<section class="page-header">
+<div class="container py-5">
 
-    <div class="container">
+```
+<div class="d-flex justify-content-between
+            align-items-center mb-4">
 
-        <h1>My Bookings</h1>
+    <div>
 
-        <p>
-            View and manage your event bookings.
+        <h1 class="fw-bold">
+            My Solar Services
+        </h1>
+
+        <p class="text-muted">
+            Track your consultations, installations and service requests.
         </p>
 
     </div>
 
-</section>
+    <a href="{% url 'contact' %}"
+       class="btn btn-success">
+
+        <i class="bi bi-plus-lg me-1"></i>
+        Request Service
+
+    </a>
+
+</div>
 
 
-<section class="container bookings-section">
+<!-- Empty State -->
 
-    {% if bookings %}
+<div class="card border-0 shadow-sm">
 
-        <div class="booking-list">
+    <div class="card-body text-center py-5">
 
-            {% for booking in bookings %}
+        <i class="bi bi-calendar-x text-muted"
+           style="font-size: 60px;">
+        </i>
 
-                <div class="booking-card">
+        <h4 class="fw-bold mt-3">
+            No Service Requests Yet
+        </h4>
 
-                    <div class="booking-header">
+        <p class="text-muted">
+            You don't have any solar service requests at the moment.
+        </p>
 
-                        <h2>
-                            {{ booking.service }}
-                        </h2>
+        <a href="{% url 'contact' %}"
+           class="btn btn-success">
 
-                        <span class="booking-status">
-                            {{ booking.status }}
-                        </span>
+            Request a Solar Service
 
-                    </div>
+        </a>
 
+    </div>
 
-                    <div class="booking-details">
+</div>
+```
 
-                        <p>
-                            <strong>Booking ID:</strong>
-                            #{{ booking.id }}
-                        </p>
-
-                        <p>
-                            <strong>Date:</strong>
-                            {{ booking.date }}
-                        </p>
-
-                        <p>
-                            <strong>Location:</strong>
-                            {{ booking.location }}
-                        </p>
-
-                        <p>
-                            <strong>Amount:</strong>
-                            ₹{{ booking.amount }}
-                        </p>
-
-                    </div>
-
-
-                    <div class="booking-actions">
-
-                        <a href="#" class="btn btn-secondary">
-                            View Details
-                        </a>
-
-                    </div>
-
-                </div>
-
-            {% endfor %}
-
-        </div>
-
-    {% else %}
-
-        <div class="empty-state">
-
-            <h2>No Bookings Yet</h2>
-
-            <p>
-                You haven't made any bookings yet.
-                Start exploring our services.
-            </p>
-
-            <a
-                href="{% url 'services' %}"
-                class="btn btn-primary"
-            >
-                Explore Services
-            </a>
-
-        </div>
-
-    {% endif %}
-
-</section>
+</div>
 
 {% endblock %}

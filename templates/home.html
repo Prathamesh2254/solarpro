@@ -1,158 +1,267 @@
 {% extends "base.html" %}
 
-{% block title %}Home | EventPlatform{% endblock %}
+{% block title %}SolarPro | Solar Energy Solutions{% endblock %}
 
 {% block content %}
 
-<section class="page-header">
-    <div class="container">
-        <h1>Welcome Home</h1>
+<!-- Hero Section -->
 
-        {% if user.is_authenticated %}
-            <p>
-                Welcome back, {{ user.username }}!
+<section class="py-5">
+
+```
+<div class="container">
+
+    <div class="row align-items-center min-vh-75">
+
+        <div class="col-lg-6">
+
+            <span class="badge bg-success-subtle text-success mb-3">
+                <i class="bi bi-sun-fill me-1"></i>
+                Clean Energy for a Better Future
+            </span>
+
+            <h1 class="display-4 fw-bold mb-4">
+                Power Your Future
+                <span class="text-success">
+                    With Solar Energy
+                </span>
+            </h1>
+
+            <p class="lead text-muted mb-4">
+                Reduce your electricity bills and switch to clean,
+                reliable and affordable solar energy solutions.
             </p>
-        {% else %}
-            <p>
-                Plan your next event with us.
-            </p>
-        {% endif %}
+
+            <div class="d-flex gap-3 flex-wrap">
+
+                <a href="{% url 'contact' %}"
+                   class="btn btn-success btn-lg">
+
+                    Get Free Consultation
+                    <i class="bi bi-arrow-right ms-2"></i>
+
+                </a>
+
+                <a href="{% url 'services' %}"
+                   class="btn btn-outline-success btn-lg">
+
+                    Explore Services
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-lg-6 mt-5 mt-lg-0">
+
+            <div class="text-center">
+
+                <i class="bi bi-sun-fill text-warning"
+                   style="font-size: 180px;">
+                </i>
+
+                <h4 class="mt-4 fw-bold">
+                    Go Solar. Save More.
+                </h4>
+
+                <p class="text-muted">
+                    Smart energy solutions for homes and businesses.
+                </p>
+
+            </div>
+
+        </div>
+
     </div>
+
+</div>
+```
+
 </section>
 
+<!-- Services Preview -->
 
-<section class="container dashboard-section">
+<section class="py-5 bg-light">
 
-    <h2>What would you like to do?</h2>
+```
+<div class="container">
 
-    <div class="card-grid">
+    <div class="text-center mb-5">
 
-        <div class="card">
-            <h3>Browse Services</h3>
+        <span class="text-success fw-semibold">
+            WHAT WE OFFER
+        </span>
 
-            <p>
-                Explore vendors and event services.
-            </p>
+        <h2 class="fw-bold mt-2">
+            Our Solar Services
+        </h2>
 
-            <a href="{% url 'services' %}" class="btn btn-primary">
-                View Services
-            </a>
-        </div>
-
-
-        {% if user.is_authenticated %}
-
-        <div class="card">
-
-            <h3>My Profile</h3>
-
-            <p>
-                Manage your account information.
-            </p>
-
-            <a href="{% url 'profile' %}" class="btn btn-primary">
-                View Profile
-            </a>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>My Bookings</h3>
-
-            <p>
-                View and manage your event bookings.
-            </p>
-
-            <a href="{% url 'my_bookings' %}" class="btn btn-primary">
-                View Bookings
-            </a>
-
-        </div>
-
-        {% endif %}
+        <p class="text-muted">
+            Complete solar solutions from installation to maintenance.
+        </p>
 
     </div>
+
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="card h-100 border-0 shadow-sm">
+
+                <div class="card-body text-center p-4">
+
+                    <i class="bi bi-house-check text-success"
+                       style="font-size: 45px;">
+                    </i>
+
+                    <h4 class="fw-bold mt-3">
+                        Residential Solar
+                    </h4>
+
+                    <p class="text-muted">
+                        Solar systems designed to reduce your home's
+                        electricity costs.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card h-100 border-0 shadow-sm">
+
+                <div class="card-body text-center p-4">
+
+                    <i class="bi bi-building text-success"
+                       style="font-size: 45px;">
+                    </i>
+
+                    <h4 class="fw-bold mt-3">
+                        Commercial Solar
+                    </h4>
+
+                    <p class="text-muted">
+                        Efficient solar solutions for offices,
+                        factories and businesses.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="col-md-4">
+
+            <div class="card h-100 border-0 shadow-sm">
+
+                <div class="card-body text-center p-4">
+
+                    <i class="bi bi-tools text-success"
+                       style="font-size: 45px;">
+                    </i>
+
+                    <h4 class="fw-bold mt-3">
+                        Maintenance
+                    </h4>
+
+                    <p class="text-muted">
+                        Professional maintenance to keep your solar
+                        system performing efficiently.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+```
 
 </section>
 
-{% endblock %}{% extends "base.html" %}
+<!-- Why Solar -->
 
-{% block title %}Home | EventPlatform{% endblock %}
+<section class="py-5">
 
-{% block content %}
+```
+<div class="container">
 
-<section class="page-header">
-    <div class="container">
-        <h1>Welcome Home</h1>
+    <div class="row align-items-center">
 
-        {% if user.is_authenticated %}
-            <p>
-                Welcome back, {{ user.username }}!
-            </p>
-        {% else %}
-            <p>
-                Plan your next event with us.
-            </p>
-        {% endif %}
-    </div>
-</section>
+        <div class="col-lg-6">
 
+            <h2 class="fw-bold mb-4">
+                Why Choose Solar Energy?
+            </h2>
 
-<section class="container dashboard-section">
+            <div class="mb-3">
 
-    <h2>What would you like to do?</h2>
+                <h5>
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    Lower Electricity Bills
+                </h5>
 
-    <div class="card-grid">
+                <p class="text-muted">
+                    Generate your own electricity and reduce dependence
+                    on the grid.
+                </p>
 
-        <div class="card">
-            <h3>Browse Services</h3>
+            </div>
 
-            <p>
-                Explore vendors and event services.
-            </p>
+            <div class="mb-3">
 
-            <a href="{% url 'services' %}" class="btn btn-primary">
-                View Services
-            </a>
-        </div>
+                <h5>
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    Environment Friendly
+                </h5>
 
+                <p class="text-muted">
+                    Produce clean energy and reduce your carbon footprint.
+                </p>
 
-        {% if user.is_authenticated %}
+            </div>
 
-        <div class="card">
+            <div>
 
-            <h3>My Profile</h3>
+                <h5>
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    Long-Term Investment
+                </h5>
 
-            <p>
-                Manage your account information.
-            </p>
+                <p class="text-muted">
+                    Solar panels can provide reliable energy for many
+                    years.
+                </p>
 
-            <a href="{% url 'profile' %}" class="btn btn-primary">
-                View Profile
-            </a>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>My Bookings</h3>
-
-            <p>
-                View and manage your event bookings.
-            </p>
-
-            <a href="{% url 'my_bookings' %}" class="btn btn-primary">
-                View Bookings
-            </a>
+            </div>
 
         </div>
 
-        {% endif %}
+
+        <div class="col-lg-6 text-center mt-4 mt-lg-0">
+
+            <i class="bi bi-lightning-charge-fill text-warning"
+               style="font-size: 150px;">
+            </i>
+
+        </div>
 
     </div>
+
+</div>
+```
 
 </section>
 
