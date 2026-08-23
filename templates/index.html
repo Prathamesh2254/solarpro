@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Welcome | EventPlatform{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="container hero-content">
+
+        <div class="hero-text">
+
+            <h1>
+                Plan Your Perfect Event
+            </h1>
+
+            <p>
+                Find trusted vendors, compare services, and organize
+                your event easily — all in one place.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="{% url 'services' %}" class="btn btn-primary">
+                    Explore Services
+                </a>
+
+                <a href="{% url 'contact' %}" class="btn btn-secondary">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="features">
+
+    <div class="container">
+
+        <h2>Everything You Need for Your Event</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+                <h3>🎯 Find Vendors</h3>
+                <p>
+                    Discover photographers, decorators, caterers,
+                    venues and more.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💰 Compare Prices</h3>
+                <p>
+                    Compare different vendors and find services
+                    within your budget.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📅 Easy Booking</h3>
+                <p>
+                    Manage your event bookings from one convenient
+                    dashboard.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>⭐ Trusted Vendors</h3>
+                <p>
+                    Connect with reliable vendors for your special
+                    occasions.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

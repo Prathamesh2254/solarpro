@@ -1,0 +1,159 @@
+{% extends "base.html" %}
+
+{% block title %}Home | EventPlatform{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <h1>Welcome Home</h1>
+
+        {% if user.is_authenticated %}
+            <p>
+                Welcome back, {{ user.username }}!
+            </p>
+        {% else %}
+            <p>
+                Plan your next event with us.
+            </p>
+        {% endif %}
+    </div>
+</section>
+
+
+<section class="container dashboard-section">
+
+    <h2>What would you like to do?</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>Browse Services</h3>
+
+            <p>
+                Explore vendors and event services.
+            </p>
+
+            <a href="{% url 'services' %}" class="btn btn-primary">
+                View Services
+            </a>
+        </div>
+
+
+        {% if user.is_authenticated %}
+
+        <div class="card">
+
+            <h3>My Profile</h3>
+
+            <p>
+                Manage your account information.
+            </p>
+
+            <a href="{% url 'profile' %}" class="btn btn-primary">
+                View Profile
+            </a>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>My Bookings</h3>
+
+            <p>
+                View and manage your event bookings.
+            </p>
+
+            <a href="{% url 'my_bookings' %}" class="btn btn-primary">
+                View Bookings
+            </a>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</section>
+
+{% endblock %}{% extends "base.html" %}
+
+{% block title %}Home | EventPlatform{% endblock %}
+
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <h1>Welcome Home</h1>
+
+        {% if user.is_authenticated %}
+            <p>
+                Welcome back, {{ user.username }}!
+            </p>
+        {% else %}
+            <p>
+                Plan your next event with us.
+            </p>
+        {% endif %}
+    </div>
+</section>
+
+
+<section class="container dashboard-section">
+
+    <h2>What would you like to do?</h2>
+
+    <div class="card-grid">
+
+        <div class="card">
+            <h3>Browse Services</h3>
+
+            <p>
+                Explore vendors and event services.
+            </p>
+
+            <a href="{% url 'services' %}" class="btn btn-primary">
+                View Services
+            </a>
+        </div>
+
+
+        {% if user.is_authenticated %}
+
+        <div class="card">
+
+            <h3>My Profile</h3>
+
+            <p>
+                Manage your account information.
+            </p>
+
+            <a href="{% url 'profile' %}" class="btn btn-primary">
+                View Profile
+            </a>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>My Bookings</h3>
+
+            <p>
+                View and manage your event bookings.
+            </p>
+
+            <a href="{% url 'my_bookings' %}" class="btn btn-primary">
+                View Bookings
+            </a>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</section>
+
+{% endblock %}
