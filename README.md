@@ -1,0 +1,1 @@
+A Django-based solar service management platform for customers to explore solar solutions, request services, manage their profiles, and track solar service bookings. Built with Python, Django, SQLite, HTML, CSS, and Bootstrap.
